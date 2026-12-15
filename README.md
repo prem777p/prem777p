@@ -22,7 +22,7 @@ I build native Android applications using **Kotlin, Java, and XML**, backed by *
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 ### 📌 Highlighted Projects
-- **[YLAN_Android](https://github.com/prem777p/YLAN_Android) & [YLAN_Server](https://github.com/prem777p/YLAN_Server):** Cross-device LAN file manager and video streaming system built with **Kotlin (Android)** and **Java Spring Boot**.
+- **[LinkBox-Android](https://github.com/prem777p/LinkBox-Android) & [YLAN_Server](https://github.com/prem777p/YLAN_Server):** Cross-device LAN file manager and video streaming system built with **Kotlin (Android)** and **Java Spring Boot**.
 - **[Encryptor](https://play.google.com/store/apps/details?id=com.pm.encrypter&hl=en):** Secure File Handling, Encrypt and decrypt files with password protection  Android app**.
 - **[IPS_GZone](https://github.com/prem777p/IPS_GZone):** Multi-role (User, Scorer, Admin) college sports management and live scoreboard app built with **Android Java, PHP, and MySQL**.
 
