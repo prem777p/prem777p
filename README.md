@@ -28,4 +28,4 @@ I build native Android applications using **Kotlin, Java, and XML**, backed by *
 
 ### 📫 Connect With Me
 - **LinkedIn:** [linkedin.com/in/prem-sharma-gwl](https://www.linkedin.com/in/prem-sharma-gwl)
-- **Email:** Prem767p@gmail.com
+- **Email:** work.premsharma@gmail.com
